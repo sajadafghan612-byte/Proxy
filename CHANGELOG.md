@@ -1,5 +1,11 @@
 # es-empty-script
 
+## 0.7.4
+
+### Patch Changes
+
+- 71bae7c: Upgrade Bunny SDK Version
+
 ## 0.7.3
 
 ### Patch Changes
